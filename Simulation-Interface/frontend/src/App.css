@@ -1,0 +1,185 @@
+
+.UIcontainer{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px ;
+  
+}
+/* Metallic panel container */
+.elevator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #cfd4da, #f0f0f0);
+  border: 2px solid #aaa;
+  border-radius: 16px;
+  box-shadow: inset 2px 2px 6px #bbb, inset -2px -2px 6px #fff,
+              4px 4px 10px rgba(0,0,0,0.3);
+  padding: 20px;
+  width: 280px;
+}
+
+/* LED display */
+.led-display {
+  background: #000;
+  color: #00ffb3;
+  font-family: 'Courier New', monospace;
+  font-size: 2rem;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 12px rgba(0, 255, 179, 0.6);
+}
+
+/* Floor buttons */
+.floor-btn {
+  background: linear-gradient(145deg, #dcdcdc, #868686);
+  border: 1px solid #999;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  margin: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.3),
+              -2px -2px 4px rgba(255,255,255,0.6);
+}
+
+.floor-btn:hover {
+  background: #00ffb3;
+  color: #000;
+  box-shadow: 0 0 12px #00ffb3, inset 0 0 6px #00ffb3;
+}
+
+/* Alarm button */
+.alarm-btn {
+  grid-column: span 2;
+  background: #d9534f;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  height: 45px;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(217,83,79,0.6);
+}
+.alarm-btn:hover {
+  background: #ff1e1e;
+  box-shadow: 0 0 15px #ff3b3b;
+}
+
+/* Grid for buttons */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: center;
+  margin-bottom: 20px;
+}
+.text-left {
+  color: #6f6c6c;
+}
+
+
+/* Outside call panel box */
+.call-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+  align-items: center;
+  background: linear-gradient(145deg, #cfd4da, #f0f0f0);
+  border: 2px solid #aaa;
+  border-radius: 12px;
+  padding: 20px 10px;
+  box-shadow: inset 2px 2px 6px #bbb, inset -2px -2px 6px #fff,
+              4px 4px 10px rgba(0,0,0,0.3);
+  gap: 12px;
+}
+
+/* Arrow buttons */
+.arrow-btn {
+  background: linear-gradient(145deg, #dcdcdc, #fefefe);
+  border: 1px solid #999;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.3),
+              -2px -2px 4px rgba(255,255,255,0.6);
+}
+
+.arrow-btn:hover {
+  background: #00ffb3;
+  color: #000;
+  box-shadow: 0 0 15px #00ffb3, inset 0 0 8px #00ffb3;
+}
+
+
+/* Lift cabin box */
+.lift-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #2c2c2c;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.6),
+              -4px -4px 10px rgba(255,255,255,0.1);
+}
+
+/* Digital display above lift */
+.lift-display {
+  background: #000;
+  color: #00ff88;
+  font-family: "Orbitron", monospace;
+  font-size: 1.5rem;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 12px #00ff88;
+}
+
+/* Lift door container */
+/* Container */
+.lift-doors {
+  position: relative;
+  width: 160px;
+  height: 200px;
+  background: #111;
+  overflow: hidden;
+  border: 3px solid #555;
+  border-radius: 6px;
+  display: flex;
+}
+
+/* Door panels */
+.door {
+  flex: 1;
+  background: linear-gradient(145deg, #888, #ccc);
+  transition: transform 1s ease-in-out;
+}
+
+/* Default = closed */
+.left-door.close {
+  transform: translateX(0);
+}
+.right-door.close {
+  transform: translateX(0);
+}
+
+/* Open state */
+.left-door.open {
+  transform: translateX(-100%);
+}
+.right-door.open {
+  transform: translateX(100%);
+}
